@@ -1,0 +1,10 @@
+[
+  {"status":200,"ms":120,"text":true,"requested":"demo","returned":"demo"},
+  {"status":200,"ms":140,"text":true,"requested":"demo","returned":"demo-v2"},
+  {"status":200,"ms":160,"text":true,"requested":"demo","returned":"demo"},
+  {"status":200,"ms":180,"text":true,"requested":"demo"},
+  {"status":200,"ms":900,"text":true,"requested":"demo","returned":"demo"},
+  {"status":200,"ms":110,"text":false},
+  {"status":429,"ms":25,"text":false},
+  {"status":0,"ms":30000,"text":false,"timeout":true}
+]

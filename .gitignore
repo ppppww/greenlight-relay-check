@@ -1,0 +1,5 @@
+.env*
+*.log
+*.json
+!sample.json
+.DS_Store
